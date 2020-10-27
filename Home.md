@@ -263,3 +263,8 @@ polygon.setPosition(item);
 */
 polygon.selected(item);
 ```
+
+10. getData返回添加，编辑，拖拽标注框后的标注数据
+```
+polygon.getData();
+```
