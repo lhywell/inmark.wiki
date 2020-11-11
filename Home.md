@@ -295,10 +295,10 @@ polygon.setData(markNoteList);
     coordinates: [[558.3230798626577,41.847382529992984],[664.28253473271,41.847382529992984],[664.28253473271,70.51483886948435],[558.3230798626577,70.51483886948435]],//左上角，右上角，左下角，右下角坐标，坐标x,y轴像素值
     id: "06216",//唯一id
     notes: "Nike Hong Kong Limited",//标注描述字符串
-    type: "Rectangle" //类型为矩形
+    type: "Polygon" //类型为矩形
 }]
 **/ 
-rect.setData(markNoteList);
+polygon.setData(markNoteList);
 ```
 
 2. 开启关闭多边形绘画
