@@ -193,109 +193,109 @@ image.selected(item,styleObj);
 ```
 #### 样式对象
 
-opts.style.fill	string	'#000'	填充样式。
+opts.style.fill string  '#000'  填充样式。
 
-opts.style.stroke	string	null	描边样式。
+opts.style.stroke   string  null    描边样式。
 
-opts.style.opacity	number	1	不透明度。
+opts.style.opacity  number  1   不透明度。
 
-opts.style.lineDash	number[]	null	描边虚线样式，参考 SVG stroke-dasharray。
+opts.style.lineDash number[]    null    描边虚线样式，参考 SVG stroke-dasharray。
 
-opts.style.lineDashOffset	number	null	描边虚线偏移，参考 SVG stroke-dashoffset。
+opts.style.lineDashOffset   number  null    描边虚线偏移，参考 SVG stroke-dashoffset。
 
-opts.style.shadowBlur	number	0	阴影模糊大小。
+opts.style.shadowBlur   number  0   阴影模糊大小。
 
-opts.style.shadowColor	string	'transparent'	阴影颜色。
+opts.style.shadowColor  string  'transparent'   阴影颜色。
 
-opts.style.shadowOffsetX	number	0	阴影横向偏移。
+opts.style.shadowOffsetX    number  0   阴影横向偏移。
 
-opts.style.shadowOffsetY	number	0	阴影纵向偏移。
+opts.style.shadowOffsetY    number  0   阴影纵向偏移。
 
-opts.style.lineWidth	number	0	线宽。
+opts.style.lineWidth    number  0   线宽。
 
-opts.style.strokeNoScale	boolean	false	描边粗细不随缩放而改变，false 则会根据缩放同比例缩放描边粗细。
+opts.style.strokeNoScale    boolean false   描边粗细不随缩放而改变，false 则会根据缩放同比例缩放描边粗细。
 
-opts.style.text	string	null	在图形中显示的文字。
+opts.style.text string  null    在图形中显示的文字。
 
-opts.style.font	string	null	文字样式，由 fontSize、 fontFamily、 fontStyle、 fontWeight 组成，建议分别设置这几项而非直接设置 font。
+opts.style.font string  null    文字样式，由 fontSize、 fontFamily、 fontStyle、 fontWeight 组成，建议分别设置这几项而非直接设置 font。
 
-opts.style.fontStyle	string	null	同 CSS font-style。
+opts.style.fontStyle    string  null    同 CSS font-style。
 
-opts.style.fontWeight	string	null	同 CSS font-weight。
+opts.style.fontWeight   string  null    同 CSS font-weight。
 
-opts.style.fontSize	string	null	同 CSS font-size。
+opts.style.fontSize string  null    同 CSS font-size。
 
-opts.style.fontFamily	string	null	同 CSS font-family。
+opts.style.fontFamily   string  null    同 CSS font-family。
 
-opts.style.textFill	string	null	文字填充样式。
+opts.style.textFill string  null    文字填充样式。
 
-opts.style.textStroke	string	null	文字描边样式。
+opts.style.textStroke   string  null    文字描边样式。
 
-opts.style.textWidth	number	null	文字宽度。
+opts.style.textWidth    number  null    文字宽度。
 
-opts.style.textHeight	number	null	文字高度，仅用于设置背景色时需要设置。
+opts.style.textHeight   number  null    文字高度，仅用于设置背景色时需要设置。
 
-opts.style.textLineWidth	number	0	文字描边宽度。
+opts.style.textLineWidth    number  0   文字描边宽度。
 
-opts.style.textLineHeight	number	0	文字行高。
+opts.style.textLineHeight   number  0   文字行高。
 
-opts.style.textPosition	string|number[]	'inside'	文字位置，可以为 'inside'、 'left'、 'right'、 'top'、 'bottom'，或一个二维数组 [x, y] 表示相对形状的位置。
+opts.style.textPosition string|number[] 'inside'    文字位置，可以为 'inside'、 'left'、 'right'、 'top'、 'bottom'，或一个二维数组 [x, y] 表示相对形状的位置。
 
-opts.style.textRect	Object	null	文字包围盒，包括 x、 y、 width、 height 属性，如果没有设置，将使用形状的包围盒。
+opts.style.textRect Object  null    文字包围盒，包括 x、 y、 width、 height 属性，如果没有设置，将使用形状的包围盒。
 
-opts.style.textOffset	number[]	null	文字位置偏移，包括 x、 y。
+opts.style.textOffset   number[]    null    文字位置偏移，包括 x、 y。
 
-opts.style.textAlign	string	null	文字水平对齐方式，可取值：'left'、 'center'、 'right'，默认根据 textPosition 计算。
+opts.style.textAlign    string  null    文字水平对齐方式，可取值：'left'、 'center'、 'right'，默认根据 textPosition 计算。
 
-opts.style.textVerticalAlign	string	null	文字垂直对齐方式，可取值：'top'、 'middle'、 'bottom'，默认根据 textPosition 计算。
+opts.style.textVerticalAlign    string  null    文字垂直对齐方式，可取值：'top'、 'middle'、 'bottom'，默认根据 textPosition 计算。
 
-opts.style.textDistance	number	5	文字与其对齐的边缘的距离，如 textPosition 为 top 时，textDistance 表示与形状上方的距离。
+opts.style.textDistance number  5   文字与其对齐的边缘的距离，如 textPosition 为 top 时，textDistance 表示与形状上方的距离。
 
-opts.style.textShadowColor	string	'transparent'	文字阴影颜色。
+opts.style.textShadowColor  string  'transparent'   文字阴影颜色。
 
-opts.style.textShadowBlur	number	0	文字阴影模糊大小。
+opts.style.textShadowBlur   number  0   文字阴影模糊大小。
 
-opts.style.textShadowOffsetX	number	0	文字阴影水平偏移。
+opts.style.textShadowOffsetX    number  0   文字阴影水平偏移。
 
-opts.style.textShadowOffsetY	number	0	文字阴影垂直偏移。
+opts.style.textShadowOffsetY    number  0   文字阴影垂直偏移。
 
-opts.style.textBoxShadowColor	string	'transparent'	文字包围盒阴影颜色。
+opts.style.textBoxShadowColor   string  'transparent'   文字包围盒阴影颜色。
 
-opts.style.textBoxShadowBlur	number	0	文字包围盒阴影模糊大小。
+opts.style.textBoxShadowBlur    number  0   文字包围盒阴影模糊大小。
 
-opts.style.textBoxShadowOffsetX	number	0	文字包围盒阴影水平偏移。
+opts.style.textBoxShadowOffsetX number  0   文字包围盒阴影水平偏移。
 
-opts.style.textBoxShadowOffsetY	number	0	文字包围盒阴影垂直偏移。
+opts.style.textBoxShadowOffsetY number  0   文字包围盒阴影垂直偏移。
 
-opts.style.transformText	boolean	false	文字是否跟随变换效果，仅对 Path 或 Image 元素有效
+opts.style.transformText    boolean false   文字是否跟随变换效果，仅对 Path 或 Image 元素有效
 
-opts.style.textRotation	number	0	文字旋转角度，仅对 Path 或 Image 元素有效，并且 transformText 应设置为 false。
+opts.style.textRotation number  0   文字旋转角度，仅对 Path 或 Image 元素有效，并且 transformText 应设置为 false。
 
-opts.style.textOrigin	string|number[]	null	文字变换中心，可以是 'center' 或一个二维数组 [x, y] 表示相对形状的位置，默认值是 textPosition。
+opts.style.textOrigin   string|number[] null    文字变换中心，可以是 'center' 或一个二维数组 [x, y] 表示相对形状的位置，默认值是 textPosition。
 
-opts.style.textBackgroundColor	string	null	文字包围盒颜色。
+opts.style.textBackgroundColor  string  null    文字包围盒颜色。
 
-opts.style.textBorderColor	string	null	文字包围盒描边颜色。
+opts.style.textBorderColor  string  null    文字包围盒描边颜色。
 
-opts.style.textBorderWidth	number	0	文字包围盒描边宽度。
+opts.style.textBorderWidth  number  0   文字包围盒描边宽度。
 
-opts.style.textBorderRadius	number	0	文字圆角大小。
+opts.style.textBorderRadius number  0   文字圆角大小。
 
-opts.style.textPadding	number|number[]	null	文字内边距，可以是 2 或 [2, 4] 或 [2, 3, 4, 5] 的形式，同 CSS Padding，单位是像素。
+opts.style.textPadding  number|number[] null    文字内边距，可以是 2 或 [2, 4] 或 [2, 3, 4, 5] 的形式，同 CSS Padding，单位是像素。
 
-opts.style.rich	Object	null	富文本样式，参考 ECharts rich 配置项。
+opts.style.rich Object  null    富文本样式，参考 ECharts rich 配置项。
 
-opts.style.truncate	Object	null	当文字过长显示不下时，显示省略号表示。
+opts.style.truncate Object  null    当文字过长显示不下时，显示省略号表示。
 
-opts.style.truncate.outerWidth	number	null	包含了 textPadding 的宽度，超出这个范围就裁剪。
+opts.style.truncate.outerWidth  number  null    包含了 textPadding 的宽度，超出这个范围就裁剪。
 
-opts.style.truncate.outerHeight	number	null	包含了 textPadding 的高度，超出这个范围就裁剪。
+opts.style.truncate.outerHeight number  null    包含了 textPadding 的高度，超出这个范围就裁剪。
 
-opts.style.truncate.ellipsis	string	'...'	默认用省略号表示超出部分，也可以对其进行自定义。
+opts.style.truncate.ellipsis    string  '...'   默认用省略号表示超出部分，也可以对其进行自定义。
 
-opts.style.truncate.placeholder	string	null	如果空间过小，导致省略号也显示不下，但是又不想空着，可能得有个什么标记表示这里是有字符的，就用个 “点”，就是在这个 placeholder 里设置。
+opts.style.truncate.placeholder string  null    如果空间过小，导致省略号也显示不下，但是又不想空着，可能得有个什么标记表示这里是有字符的，就用个 “点”，就是在这个 placeholder 里设置。
 
-opts.style.blend	string	null	混合模式，同 Canvas globalCompositeOperation。
+opts.style.blend    string  null    混合模式，同 Canvas globalCompositeOperation。
 
 #### 设置css样式
 ```html
@@ -398,13 +398,13 @@ rect.open();//开启矩形绘画
 rect.close();//关闭矩形绘画
 ```
 
-3.设置当前的图层的zlevel值,值相同的在同一个图层
+3. 设置当前的图层的zlevel值,值相同的在同一个图层
 ```
 rect.setZIndex(2);
 
 ```
 
-4.设置当前样式
+4. 设置当前样式
 ```
 rect.setOptionStyle({
  fill: 'rgba(255,60,60,.1)',
@@ -461,13 +461,13 @@ polygon.open();//开启多边形绘画
 polygon.close();//关闭多边形绘画
 ```
 
-3.设置当前的图层的zlevel值,值相同的在同一个图层
+3. 设置当前的图层的zlevel值,值相同的在同一个图层
 ```
 polygon.setZIndex(2);
 
 ```
 
-4.设置当前样式
+4. 设置当前样式
 ```
 polygon.setOptionStyle({
  fill: 'rgba(255,60,60,.1)',
@@ -542,13 +542,13 @@ text.setData(textList);
 ```
 
 
-3.设置当前的图层的zlevel值,值相同的在同一个图层
+2. 设置当前的图层的zlevel值,值相同的在同一个图层
 ```
 text.setZIndex(2);
 
 ```
 
-4.设置当前样式
+3. 设置当前样式
 ```
 text.setOptionStyle({
  textFill: 'rgba(255,60,60,.1)'
@@ -556,7 +556,7 @@ text.setOptionStyle({
 
 ```
 
-5.删除所有文字
+4. 删除所有文字
 ```
 text.removeAll();
 ```
