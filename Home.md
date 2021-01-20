@@ -501,6 +501,7 @@ data：数组类型，绘画文字数据，选填
 
 event：对象类型，选填，参见回调方法
 
+
 #### 回调方法 or 事件监听方法
 onSelected：选中某个文字
 
@@ -510,13 +511,15 @@ onImageDrag：图片拖拽开始
 
 onImageDragEnd：图片拖拽结束
 
-rect.addEventListener('onSelected', function(e, data) {});
 
-rect.addEventListener('onHover', function(e, data) {});
+text.addEventListener('onSelected', function(e, data) {});
 
-rect.addEventListener('onImageDrag', function(e) {});
+text.addEventListener('onHover', function(e, data) {});
 
-rect.addEventListener('onImageDragEnd', function(e) {});
+text.addEventListener('onImageDrag', function(e) {});
+
+text.addEventListener('onImageDragEnd', function(e) {});
+
 
 #### 实例方法
 
@@ -530,9 +533,9 @@ text.setData(textList);
     id: window.btoa(Math.random()),
     type: 'Text',
     word: 'Hello world',
-    width: 120,
-    height: 40,
-    position: [110, 20]
+    width: 120,//文字宽度
+    height: 40,//文字高度
+    position: [110, 20]//文字位置
 }]
 **/ 
 text.setData(textList);
